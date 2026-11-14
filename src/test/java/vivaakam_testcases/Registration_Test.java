@@ -198,7 +198,7 @@ public class Registration_Test extends BaseTest {
         registration.enterInitials("Sandeepani");
         registration.selectCountry();
         registration.selectResidentialStatus();
-        registration.enterPhoneNumber("12345678910");
+        registration.enterPhoneNumber("125345678910");
 
         registration.selectTermsAndPrivacy();
 
